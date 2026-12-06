@@ -5,7 +5,7 @@ Written [12/2], before running any model.
 ## Models
 - CLIP ViT-B/32 (openai/clip-vit-base-patch32)
 - CLIP ViT-L/14 (openai/clip-vit-large-patch14)
-- SigLIP: added only if time allows. If added, it will be recorded here with the date.
+- google/siglip-base-patch16-224
 
 ## Task
 8-way forced choice among: cat, fish, tree, shoe, strawberry, ice cream cone, key, umbrella.
