@@ -4,7 +4,7 @@ All 40 drawings are original and made by me in Procreate.
 
 ## Settings (identical for every drawing)
 - Canvas: 2048 x 2048 px, white background, exported as PNG
-- Brush: Monoline, black, size [X]%, StreamLine [X]%
+- Brush: Monoline, black
 - No color, text, shading, or backgrounds
 
 
